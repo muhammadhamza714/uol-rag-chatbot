@@ -1,0 +1,6 @@
+flask
+astrapy
+groq
+fastembed
+python-dotenv
+gunicorn
