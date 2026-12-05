@@ -13,7 +13,7 @@ COLLECTION_NAME = "course_docs"
 TOP_K = 3
 MIN_SIMILARITY = 0.20
 LLM_MODEL = "openai/gpt-oss-120b"
-CACHE_DIR = str(Path(__file__).parent / ".model_cache")
+CACHE_DIR = "/tmp/model_cache"
 
 _model = None
 _collection = None
